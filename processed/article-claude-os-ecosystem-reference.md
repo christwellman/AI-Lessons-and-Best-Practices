@@ -27,23 +27,23 @@ This document describes a system that changes Claude into an execution engine. D
 
 ## Techniques / Prompts Extracted
 
-- CODE0
-- CODE1
-- CODE2
-- CODE3
-- CODE4
-- CODE5
-- CODE6
-- CODE7
-- CODE8
-- CODE9
-- CODE10
-- CODE11
-- CODE12
-- CODE13
-- CODE14
-- CODE15
-- CODE16
+- `/fork`
+- `/checkpoint`
+- `/scope`
+- `/usage-report`
+- `/diff-review`
+- `/security-scan`
+- `ULTRATHINK`
+- `BEASTMODE`
+- `MEGAPROMPT`
+- `L99 XRAY`
+- `STEELMAN`
+- `CRITIC MODE`
+- `FIRSTPRINCIPLES`
+- `caveman`
+- `superpowers`
+- `context7`
+- `/init`
 
 ## Full Content
 

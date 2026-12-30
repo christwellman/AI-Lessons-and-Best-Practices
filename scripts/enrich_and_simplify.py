@@ -101,8 +101,8 @@ ASD-STE100 rules for "summary" and "key_takeaways" ONLY (never rewrite
 - One instruction or fact per sentence. Max ~20 words per sentence.
 - No idioms, no filler phrases.
 - Never remove a fact, number, condition, or qualifier that changes meaning.
-- Do not alter text inside \x00CODE#\x00 placeholders — copy them through as-is
-  if you use them in a quote.
+- Text like [[CODE_0]] is a placeholder for code or a URL. Copy placeholders
+  through exactly, brackets included, if you use them in a quote.
 """
 
 
@@ -131,12 +131,20 @@ def body_hash(body: str) -> str:
     return hashlib.sha256(body.encode()).hexdigest()
 
 
+# Placeholders must be printable: the original \x00CODE0\x00 form lost its NUL
+# delimiters on the round trip through the model, so restore() never matched and
+# docs were saved with a literal "CODE0" where a prompt should be. The pattern
+# also accepts the forms models mangle placeholders into (dropped brackets,
+# underscore or NULs).
+PLACEHOLDER_RE = re.compile(r"\[\[CODE_(\d+)\]\]|\x00?\bCODE_?(\d+)\b\x00?")
+
+
 def protect(text: str):
     placeholders = {}
     counter = [0]
 
     def stash(match):
-        key = f"\x00CODE{counter[0]}\x00"
+        key = f"[[CODE_{counter[0]}]]"
         placeholders[key] = match.group(0)
         counter[0] += 1
         return key
@@ -148,8 +156,17 @@ def protect(text: str):
 
 
 def restore(text: str, placeholders: dict) -> str:
-    for key, val in placeholders.items():
-        text = text.replace(key, val)
+    def put_back(match):
+        num = match.group(1) or match.group(2)
+        return placeholders.get(f"[[CODE_{num}]]", match.group(0))
+
+    # A stashed URL can itself contain an earlier placeholder (inline code in a
+    # link), so repeat until stable. Each pass only unwraps older placeholders.
+    for _ in range(3):
+        restored = PLACEHOLDER_RE.sub(put_back, text)
+        if restored == text:
+            break
+        text = restored
     return text
 
 

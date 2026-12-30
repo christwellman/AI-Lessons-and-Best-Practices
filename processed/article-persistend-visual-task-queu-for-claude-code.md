@@ -20,7 +20,7 @@ Claude Queue is a local visual task tracker for Claude Code. It uses a markdown 
 ## Key Takeaways
 
 - Use a local markdown file to track tasks in a single session.
-- Type  CODE0  to get the tool.
+- Type https://github.com/dannygreer/claude-queue  to get the tool.
 - Add new tasks to the queue while the agent works.
 - View the live tracker in a second terminal pane by typing qw.
 - Read plain-English logs on finished tasks to see what shipped.

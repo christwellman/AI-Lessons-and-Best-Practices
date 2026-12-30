@@ -8,19 +8,19 @@ tools) can read it, not just humans.
 ## What's in here now
 
 <!-- BEGIN GENERATED STATS -->
-66 docs (59 articles, 7 YouTube transcripts), ~219k words, all classified
+68 docs (61 articles, 7 YouTube transcripts), ~229k words, all classified
 and simplified:
 
 | category | docs |
 | --- | --- |
 | techniques | 24 |
-| tools | 14 |
-| best-practices | 11 |
+| tools | 15 |
+| best-practices | 12 |
 | prompts | 7 |
 | skills | 6 |
 | trends | 4 |
 
-34 docs carry extracted techniques/prompts.
+36 docs carry extracted techniques/prompts.
 <!-- END GENERATED STATS -->
 
 Regenerated from `index/manifest.json` by
@@ -32,6 +32,8 @@ these counts under `generated_entries`, `categories`, and
 ## How it's organized
 
 ```
+library/
+  best-practices.md         # start here: 20 practices, each with a measure and target
 raw/
   <slug>.md               # local scratch space, gitignored, not tracked
 processed/
@@ -45,6 +47,11 @@ scripts/
   update_readme_stats.py    # manifest -> README "What's in here now"
 .cache/                     # gitignored — enrich hash cache, regenerable
 ```
+
+`library/best-practices.md` is the scoring checklist: it condenses the docs in
+`processed/` into 20 practices, each with a measure, a target and its sources.
+It also lists older advice that newer sources overtake. It is edited by hand, so
+review it when you add docs that change a recommendation.
 
 `processed/` is flat (no category subfolders): a doc's category can change
 on re-classification without moving/renaming files, and

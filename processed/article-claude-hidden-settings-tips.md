@@ -27,15 +27,15 @@ This document lists eighteen settings for Claude, Claude Code, and the API. Thes
 
 ## Techniques / Prompts Extracted
 
--  CODE0
--  CODE1
--  CODE2
--  CODE3
--  CODE4
--  CODE5
--  CODE6
--  CODE7
--  CODE8
+- `~/.claude/settings.json`
+- `enabledPlugins`
+- `mcpServers..enabled: false`
+- `model`
+- `hooks.SessionStart`
+- `disableAllHooks: true`
+- `cleanupPeriodDays`
+- `cache_control`
+- `inference_geo`
 
 ## Full Content
 

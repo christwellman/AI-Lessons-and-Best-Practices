@@ -28,11 +28,22 @@ This guide explains how to make infographics with Claude using HTML and CSS inst
 
 ## Techniques / Prompts Extracted
 
--  CODE0
--  CODE1
--  CODE2
--  CODE3
--  CODE4
+- ```
+You are the design lead on this project. I'm not a designer, and I make the final calls, so talk to me in plain language.
+
+The attached reference images are the look I want. Study them together and extract the design system they share.
+
+• Read the references. Identify: the palette as 4-6 named hex values with roles (background, surface, ink, accent, muted); typography for 2-3 roles (display, body, utility/label) — if a typeface isn't freely available, name the closest Google Font and say what it trades off; spacing rhythm, corner radius, border and shadow treatment, density; the layout logic; and the one signature element that makes this look recognizable.
+• Report back in under 200 words, no jargon. For each choice, say what it is and what it does for the reader ("near-black text on warm off-white — calm, reads like print"). Flag anything you're inferring rather than actually seeing.
+• Where the references disagree, or where a real decision is still open, ask me. Use the AskUserQuestion tool, 2-4 questions maximum, plain-language options with the trade-off spelled out. Don't ask me anything you can answer from the images.
+• Then write DESIGN_SYSTEM.md: a :root CSS variable block, the type scale with concrete sizes and weights, spacing and radius values, the Google Fonts link tag, one paragraph on layout logic, the signature element, and a short "this design never does" list of the things that would break the look.
+• Build tokens-preview.html — one page showing the swatches, the type scale, and one example card — so I can see the system before we use it. Screenshot it, compare against my references, fix whatever drifted.
+• Don't design anything else yet. Fidelity to my references beats your own taste here. If you'd normally make a bolder choice, note it at the end as an option instead of using it.
+```
+- `DESIGN_SYSTEM.md`
+- `tokens-preview.html`
+- `tokens-preview.html`
+- https://ruben.substack.com/p/infographics
 
 ## Full Content
 

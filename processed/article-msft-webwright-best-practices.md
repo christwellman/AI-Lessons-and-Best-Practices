@@ -26,8 +26,31 @@ The document explains how to convert web browsing agent trajectories into standa
 
 ## Techniques / Prompts Extracted
 
--  CODE0
--  CODE1
+- ```python
+# Conceptual representation of parameter lifting in learn.py
+def lift_parameters(solves: list[ScriptAST], spec: TaskSpec) -> ParameterizedSkill:
+    skeleton = extract_common_ast(solves)
+    for param_key in spec.parameters:
+        variance_nodes = find_varying_literals(solves, param_key)
+        skeleton.replace_literals_with_flag(variance_nodes, flag_name=f"--{param_key}")
+    return generate_standalone_cli(skeleton)
+
+```
+- ```python
+# Excerpt pattern from generated skill.py
+import typer
+from playwright.sync_api import sync_playwright
+
+app = typer.Typer()
+
+@app.command()
+def run(origin_city: str = typer.Option(...), date: str = typer.Option(...)):
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        # Re-executes the distilled, fixed Playwright interactions
+        ...
+
+```
 
 ## Full Content
 

@@ -19,7 +19,7 @@ Google Pomelli is a free tool that creates a full brand kit from a URL or photos
 
 ## Key Takeaways
 
-- Access Google Pomelli at  CODE0  to start the process.
+- Access Google Pomelli at https://labs.google.com/pomelli)  to start the process.
 - Input a website URL or two to three product photos to build Business DNA.
 - Use the photo shoot feature to make AI product images.
 - Generate a complete website from the brand kit automatically.

@@ -27,13 +27,26 @@ Use a four step planning loop to improve artificial intelligence code generation
 
 ## Techniques / Prompts Extracted
 
--  CODE6
--  CODE2
--  CODE0
--  CODE3
--  CODE4
--  CODE5
--  CODE1
+- https://res.cloudinary.com/total-typescript/image/upload/v1768312499/ai-hero-images/xovcskktfuk5pii70fxe.png)
+- `CLAUDE.md`
+- ```md
+## Plan Mode
+
+- Make the plan extremely concise. Sacrifice grammar for the sake of concision.
+- At the end of each plan, give me a list of unresolved questions to answer, if any.
+```
+- `CLAUDE.md`
+- `AGENTS.md`
+- `~/.claude/CLAUDE.md`
+- ```bash
+mkdir -p ~/.claude && cat >> ~/.claude/CLAUDE.md << 'EOF'
+
+## Plan Mode
+
+- Make the plan extremely concise. Sacrifice grammar for the sake of concision.
+- At the end of each plan, give me a list of unresolved questions to answer, if any.
+EOF
+```
 
 ## Full Content
 

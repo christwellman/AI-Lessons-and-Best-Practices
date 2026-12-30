@@ -1,5 +1,5 @@
 {
-  "generated_entries": 66,
+  "generated_entries": 68,
   "categories": [
     "best-practices",
     "prompts",
@@ -9,7 +9,7 @@
     "trends"
   ],
   "ste100_pending": 0,
-  "ste100_simplified": 66,
+  "ste100_simplified": 68,
   "entries": [
     {
       "id": "article_743dd925",
@@ -1178,6 +1178,28 @@
       "has_extracted_techniques": true
     },
     {
+      "id": "article_89de69be",
+      "title": "Reddit saves ranked with MoSCoW: AI and coding-agent items (Dec 30, 2026)",
+      "source_type": "article",
+      "source_url": "",
+      "author": "",
+      "published": "2026-12-30",
+      "ingested": "2026-12-30",
+      "category": "tools",
+      "tags": [
+        "claude-code",
+        "ai-agents",
+        "workflow-setup",
+        "github-repos"
+      ],
+      "summary": "This document lists top Reddit posts about AI and coding agents from December 2026. It highlights GitHub repositories, workflows, and tools for Claude Code. The content includes setup guides, model routing techniques, and memory management strategies.",
+      "ste100_status": "simplified",
+      "ste100_model": "gemini-3.5-flash-lite",
+      "path": "processed/article-reddit-saves-moscow-ai-items-dec-2026.md",
+      "word_count": 6884,
+      "has_extracted_techniques": true
+    },
+    {
       "id": "article_c9e3a52b",
       "title": "Single Markdown File Memory",
       "source_type": "article",
@@ -1198,6 +1220,28 @@
       "path": "processed/article-single-markdown-file-memory.md",
       "word_count": 459,
       "has_extracted_techniques": false
+    },
+    {
+      "id": "article_45c90c4f",
+      "title": "Staying current with AI, and 10 must-dos for your coding assistant (Dec 2026)",
+      "source_type": "article",
+      "source_url": "",
+      "author": "",
+      "published": "2026-12-29",
+      "ingested": "2026-12-30",
+      "category": "best-practices",
+      "tags": [
+        "coding-assistant",
+        "ai-security",
+        "agent-workflows",
+        "prompt-engineering"
+      ],
+      "summary": "This document gives ten curated resources and ten essential rules for AI coding assistants. It covers security considerations, account separation, short configuration files, pass/fail checks, and prompt context management. All recommendations rely on multiple independent practitioner sources.",
+      "ste100_status": "simplified",
+      "ste100_model": "gemini-3.5-flash-lite",
+      "path": "processed/article-staying-current-with-ai-and-10-must-dos-for-your-coding-assistant-dec-2026.md",
+      "word_count": 2915,
+      "has_extracted_techniques": true
     },
     {
       "id": "article_a49a410c",
